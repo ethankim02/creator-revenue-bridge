@@ -11,6 +11,7 @@
 | [배포 준비 기록](deployment-notes.md) | Base Sepolia와 운영 이미지 배포 절차, 발견 사항과 잔여 작업 |
 | [운영 배포 가이드](production-deployment.md) | GHCR 이미지 게시, self-hosted runner와 실패 시 복구 절차 |
 | [법률 및 리서치 노트](legal-and-research-notes.md) | 증권성·권리 집행 관련 검토 과제와 연구 아이디어 |
+| [미래 수익 RWA 리서치](research/future-revenue-rwa.md) | 수익청구권의 정의, 검증·정산 구조와 블록체인이 더하는 가치 (영문 아티클) |
 
 ## 기록 원칙
 
